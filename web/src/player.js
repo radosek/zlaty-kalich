@@ -306,6 +306,8 @@ export function mount(root, { lang = "cs", onQuit } = {}) {
       data: movie,
       swfFileName: "kalich.swf",
       base: base.href,
+      // Ruffle only routes fscommand (music, saves) to onFSCommand with script access.
+      allowScriptAccess: true,
       autoplay: "on",
       unmuteOverlay: "hidden",
       splashScreen: false,
